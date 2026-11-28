@@ -45,7 +45,7 @@ aichat();
 if ( file_exists( AICHAT_PLUGIN_DIR . 'plugin-update-checker/plugin-update-checker.php' ) ) {
 	require_once AICHAT_PLUGIN_DIR . 'plugin-update-checker/plugin-update-checker.php';
 
-	$aichat_github_repo  = 'Petar-Taneski/Amalio';
+	$aichat_github_repo  = 'PamalaSol/Amalio';
 	$aichat_github_token = get_option( 'aichat_github_token', '' );
 
 	$aichat_update_checker = YahnisElsts\PluginUpdateChecker\v5\PucFactory::buildUpdateChecker(
