@@ -16,12 +16,12 @@ AI Chat Assistant is a lightweight chatbot plugin that learns from your website 
 
 **Key Features:**
 
-* Trained on your actual site content — no manual FAQ setup
-* Site navigation guidance — tells users exactly where to find things
-* Multilingual support — works with TranslatePress, WPML, and Polylang
+* Trained on your actual site content: no manual FAQ setup
+* Site navigation guidance: tells users exactly where to find things
+* Multilingual support: works with TranslatePress, WPML, and Polylang
 * Streaming responses for a natural chat experience
 * Configurable rate limits per visitor
-* BYOK (Bring Your Own Key) — uses your own Gemini API key
+* BYOK (Bring Your Own Key): uses your own Gemini API key
 * Mobile responsive floating chat widget
 * Customizable colors and position
 

@@ -2,6 +2,8 @@
 
 > Built by Petar Taneski at [Amala Solutions](https://amalasolutions.com). Shared here as a portfolio copy with Amala's permission; the original lives in Amala's own repository.
 
+Want to know what happens behind the chat bubble? Read [How Amalio works](HOW-IT-WORKS.md).
+
 AI-powered WordPress chatbot that learns from your site content and guides visitors with intelligent, contextual responses.
 
 ---
@@ -9,41 +11,41 @@ AI-powered WordPress chatbot that learns from your site content and guides visit
 ## Features
 
 ### Core Functionality
-- **Zero-configuration knowledge base** — automatically learns from published pages and posts
-- **Intelligent site navigation** — provides clickable links to relevant pages based on visitor questions
-- **Real-time streaming responses** — Server-Sent Events for instant, progressive answers
-- **Multi-provider LLM support** — Google Gemini, OpenAI (GPT-4.1/4o), Anthropic (Claude)
-- **Custom knowledge editor** — add information not present on the site
-- **Page exclusion** — control which pages the bot can reference
-- **Contact escalation** — auto-detects email and phone from site content
+- **Zero-configuration knowledge base**: automatically learns from published pages and posts
+- **Intelligent site navigation**: provides clickable links to relevant pages based on visitor questions
+- **Real-time streaming responses**: Server-Sent Events for instant, progressive answers
+- **Multi-provider LLM support**: Google Gemini, OpenAI (GPT-4.1/4o), Anthropic (Claude)
+- **Custom knowledge editor**: add information not present on the site
+- **Page exclusion**: control which pages the bot can reference
+- **Contact escalation**: auto-detects email and phone from site content
 
 ### Multilingual
-- **Automatic language detection** — integrates with TranslatePress, WPML, Polylang
-- **Manual language override** — set site language directly in settings
-- **20+ supported languages** — including Macedonian, Albanian, English, Serbian, Turkish, and more
-- **Auto-translation** — welcome messages, suggestions, and disclaimers translate to site language on re-index
+- **Automatic language detection**: integrates with TranslatePress, WPML, Polylang
+- **Manual language override**: set site language directly in settings
+- **20+ supported languages**: including Macedonian, Albanian, English, Serbian, Turkish, and more
+- **Auto-translation**: welcome messages, suggestions, and disclaimers translate to site language on re-index
 
 ### User Experience
-- **Cross-tab session persistence** — chat history follows visitors across pages and browser tabs
-- **Browser tab notifications** — flashing unread count when bot responds in background tab
-- **Subtle audio notification** — optional sound on new bot messages
-- **Mobile-optimized** — full-screen takeover on screens under 768px
-- **Accessibility compliant** — 44×44px touch targets, focus-visible indicators, ARIA roles, keyboard navigation
+- **Cross-tab session persistence**: chat history follows visitors across pages and browser tabs
+- **Browser tab notifications**: flashing unread count when bot responds in background tab
+- **Subtle audio notification**: optional sound on new bot messages
+- **Mobile-optimized**: full-screen takeover on screens under 768px
+- **Accessibility compliant**: 44×44px touch targets, focus-visible indicators, ARIA roles, keyboard navigation
 
 ### Customization
-- **Widget positioning** — bottom-right, bottom-left, middle-right, middle-left
-- **Custom branding** — upload custom icon via WordPress Media Library or choose from presets
-- **Color controls** — header, bubble, bot message colors
-- **Animation options** — slide, fade, or scale open animation with optional bubble pulse
-- **Typography** — adjustable font size
-- **Custom disclaimer** — add legal or informational text below chat input
+- **Widget positioning**: bottom-right, bottom-left, middle-right, middle-left
+- **Custom branding**: upload custom icon via WordPress Media Library or choose from presets
+- **Color controls**: header, bubble, bot message colors
+- **Animation options**: slide, fade, or scale open animation with optional bubble pulse
+- **Typography**: adjustable font size
+- **Custom disclaimer**: add legal or informational text below chat input
 
 ### Security & Performance
-- **Rate limiting** — configurable messages per hour per session
-- **WordPress coding standards** — full sanitization, escaping, nonces, capability checks
-- **Conversation history** — stored in custom database table
-- **Transient caching** — reduces API calls and improves response time
-- **Clean uninstall** — removes all tables, options, and transients on deletion
+- **Rate limiting**: configurable messages per hour per session
+- **WordPress coding standards**: full sanitization, escaping, nonces, capability checks
+- **Conversation history**: stored in custom database table
+- **Transient caching**: reduces API calls and improves response time
+- **Clean uninstall**: removes all tables, options, and transients on deletion
 
 ---
 
@@ -162,7 +164,7 @@ Macedonian, Albanian, English, Serbian, Turkish, Bulgarian, Greek, Romanian, Cro
 
 ## Auto-Updates
 
-**Coming soon** — GitHub-based auto-updates via plugin-update-checker. Future releases will notify you directly in the WordPress admin dashboard.
+**Coming soon**: GitHub-based auto-updates via plugin-update-checker. Future releases will notify you directly in the WordPress admin dashboard.
 
 ---
 
@@ -177,7 +179,7 @@ Macedonian, Albanian, English, Serbian, Turkish, Bulgarian, Greek, Romanian, Cro
 ### Modifying the Widget
 - **JavaScript**: Edit `public/js/chat-widget.js`
 - **CSS**: Edit `public/css/chat-widget.css`
-- **No build step required** — vanilla JavaScript and CSS
+- **No build step required**: vanilla JavaScript and CSS
 
 ### Modifying the Admin Panel
 - **JavaScript**: Edit `admin/js/admin.js`
